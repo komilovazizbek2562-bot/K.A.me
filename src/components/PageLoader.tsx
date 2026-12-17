@@ -53,7 +53,7 @@ export function PageLoader({ onComplete }: PageLoaderProps) {
         <div className="flex items-center gap-3">
           <span className="h-1.5 w-1.5 rounded-full bg-blue-500 shadow-[0_0_12px_#3b82f6]" />
           <span className="font-display text-xl font-bold tracking-[0.34em] text-white sm:text-2xl">
-            SHAHJAHON
+            AZIZBEK
           </span>
         </div>
 

@@ -62,8 +62,8 @@ export const NAV_ITEMS = [
 ] as const;
 
 export const PERSONAL_INFO = {
-  brandName: 'SHAHJAHON',
-  fullName: 'Shahjahon Komilov',
+  brandName: 'AZIZBEK',
+  fullName: 'Azizbek Komilov',
   shortRole: 'Creative Developer & Technology Enthusiast',
   roles: [
     'Student',
@@ -80,7 +80,7 @@ export const PERSONAL_INFO = {
 export const ABOUT_CONTENT = {
   headline: 'More Than Just Code.',
   paragraphs: [
-    "I'm Shahjahon, a technology enthusiast and aspiring developer passionate about building digital experiences.",
+    "I'm Azizbek, a technology enthusiast and aspiring developer passionate about building digital experiences.",
     'I enjoy exploring programming, experimenting with new technologies, designing modern interfaces, and transforming creative ideas into real projects.',
     'My journey is driven by curiosity, creativity, and the desire to build something meaningful.',
   ],
@@ -252,7 +252,7 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       'A futuristic personal digital space combining real-time Three.js 3D graphics, GSAP scroll choreography, and custom design architecture.',
     description:
-      'Built as an original digital identity for Shahjahon Komilov, this project explores how WebGL shaders, particle fields, smooth scrolling, magnetic interactions, and disciplined dark glassmorphism come together without sacrificing accessibility or performance.',
+      'Built as an original digital identity for Azizbek Komilov, this project explores how WebGL shaders, particle fields, smooth scrolling, magnetic interactions, and disciplined dark glassmorphism come together without sacrificing accessibility or performance.',
     highlights: [
       'Interactive Three.js 3D kinetic sculpture and particle environment',
       'GSAP ScrollTrigger horizontal timeline and staggered text reveals',
@@ -342,28 +342,28 @@ export const CONTACT_CHANNELS: ContactChannel[] = [
   {
     id: 'email',
     label: 'Email',
-    placeholderValue: 'shahjahon.placeholder@example.com',
+    placeholderValue: 'azizbek.placeholder@example.com',
     note: 'Placeholder email — replace with verified address',
     iconKey: 'mail',
   },
   {
     id: 'github',
     label: 'GitHub',
-    placeholderValue: 'github.com/shahjahon-placeholder',
+    placeholderValue: 'github.com/azizbek-placeholder',
     note: 'Placeholder profile — awaiting real repository URL',
     iconKey: 'github',
   },
   {
     id: 'telegram',
     label: 'Telegram',
-    placeholderValue: 't.me/shahjahon_placeholder',
+    placeholderValue: 't.me/azizbek_placeholder',
     note: 'Placeholder handle — awaiting verified username',
     iconKey: 'send',
   },
   {
     id: 'social',
     label: 'Social Media',
-    placeholderValue: 'linkedin.com/in/shahjahon-placeholder',
+    placeholderValue: 'linkedin.com/in/azizbek-placeholder',
     note: 'Placeholder social profile',
     iconKey: 'globe',
   },

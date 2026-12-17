@@ -311,7 +311,7 @@ export function ProjectVisualStage({ variant, compact = false }: ProjectVisualSt
               <Layers className="h-7 w-7 text-blue-300" />
             </div>
             <span className="mt-3 font-display text-sm font-semibold tracking-[0.22em] text-white/90">
-              SHAHJAHON // SPACE
+              AZIZBEK // SPACE
             </span>
           </div>
 
